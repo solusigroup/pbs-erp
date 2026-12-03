@@ -45,20 +45,28 @@
 
     <!-- Paper Canvas -->
     <div class="max-w-4xl mx-auto bg-white text-slate-900 rounded-2xl shadow-2xl p-8 border border-slate-200">
-        
+        @php
+            $namaPkp = strtoupper($perusahaan->nama_perusahaan ?? 'PT PINASTIKA BHAKTI SEMESTA');
+            $npwpPkp = $perusahaan->npwp ?? '0436882328602000';
+            $noSppkp = $perusahaan->nomor_sppkp ?? 'DN26179550606496167356113';
+            $tanggalSppkpText = ($perusahaan && $perusahaan->tanggal_sppkp)
+                ? \Carbon\Carbon::parse($perusahaan->tanggal_sppkp)->format('d-F-Y')
+                : '24-November-2026';
+        @endphp
+
         <!-- Official Tax Status Notice -->
-        <div class="border border-purple-300 bg-purple-50 text-purple-950 px-4 py-2 rounded-xl mb-4 text-[11px] flex items-center justify-between">
+        <div class="border border-emerald-300 bg-emerald-50 text-emerald-950 px-4 py-2.5 rounded-xl mb-4 text-[11px] flex items-center justify-between gap-3">
             <div class="flex items-center gap-3">
                 <div class="h-8 w-8 shrink-0 flex items-center justify-center">
                     <img src="{{ asset('images/logo-pbs.png') }}" alt="Logo PT Pinastika Bhakti Semesta" class="h-full w-full object-contain">
                 </div>
                 <div>
-                    <span class="font-bold text-slate-900">PT PINASTIKA BHAKTI SEMESTA</span> &bull; 
-                    <span><strong>Status Perpajakan:</strong> Nomor Pengukuhan PKP dalam proses penetapan KPP Pratama Mojokerto.</span>
+                    <span class="font-bold text-slate-900">{{ $namaPkp }}</span> &bull;
+                    <span><strong>Status PKP Resmi (SPPKP):</strong> <span class="font-mono font-bold">{{ $noSppkp }}</span> &mdash; terhitung sejak {{ $tanggalSppkpText }}, dan memiliki hak dan kewajiban perpajakan sesuai peraturan perundang-undangan di bidang perpajakan yang berlaku.</span>
                 </div>
             </div>
-            <span class="font-bold uppercase tracking-wider text-[10px] bg-purple-200 px-2 py-0.5 rounded text-purple-900 shrink-0">
-                PROFORMA e-FAKTUR PPN
+            <span class="font-bold uppercase tracking-wider text-[10px] bg-emerald-200 px-2.5 py-1 rounded text-emerald-950 shrink-0">
+                e-FAKTUR PPN &bull; PKP RESMI
             </span>
         </div>
 
@@ -78,16 +86,20 @@
                 <h3 class="font-bold text-slate-950 uppercase text-[11px] mb-2">Pengusaha Kena Pajak</h3>
                 <table class="w-full text-xs">
                     <tr>
-                        <td class="w-24 text-slate-600 py-0.5">Nama</td>
-                        <td class="font-bold text-slate-950">: {{ $perusahaan->nama_perusahaan ?? 'PT PINASTIKA BHAKTI SEMESTA' }}</td>
+                        <td class="w-28 text-slate-600 py-0.5">Nama</td>
+                        <td class="font-bold text-slate-950">: {{ $namaPkp }}</td>
                     </tr>
                     <tr>
                         <td class="text-slate-600 py-0.5">Alamat</td>
                         <td class="text-slate-800">: {{ $perusahaan->alamat ?? 'Jl. Suromulang Barat VI/20, Mojokerto, Jawa Timur' }}</td>
                     </tr>
                     <tr>
-                        <td class="text-slate-600 py-0.5">NPWP</td>
-                        <td class="font-mono font-bold text-slate-950">: {{ $perusahaan->npwp ?? '43.688.232.8-602.000' }} <span class="text-[10px] font-normal text-purple-700">(Status PKP: Dalam Proses Pengajuan)</span></td>
+                        <td class="text-slate-600 py-0.5">NIK / NPWP</td>
+                        <td class="font-mono font-bold text-slate-950">: {{ $npwpPkp }}</td>
+                    </tr>
+                    <tr>
+                        <td class="text-slate-600 py-0.5">Nomor SPPKP</td>
+                        <td class="font-mono font-bold text-slate-950">: {{ $noSppkp }} <span class="text-[10px] font-sans font-normal text-emerald-700">(Terhitung sejak {{ $tanggalSppkpText }})</span></td>
                     </tr>
                 </table>
             </div>
@@ -207,6 +219,7 @@
                 <p><strong>Catatan Perpajakan:</strong></p>
                 <p>1. Dokumen ini disiapkan sebagai dasar pencatatan perpajakan resmi transaksi pasokan RDF ke PT Semen Indonesia Group.</p>
                 <p>2. Bukti Pemungutan PPN (NTPN/BPU) dari WAPU BUMN akan direkonsiliasikan pada SPT Masa PPN PT PBS.</p>
+                <p>3. Pengusaha Kena Pajak (Nomor SPPKP: <span class="font-mono font-semibold text-slate-700">{{ $noSppkp }}</span>) terhitung sejak {{ $tanggalSppkpText }}, dan memiliki hak dan kewajiban perpajakan sesuai peraturan perundang-undangan di bidang perpajakan yang berlaku.</p>
             </div>
 
             <div class="text-center">

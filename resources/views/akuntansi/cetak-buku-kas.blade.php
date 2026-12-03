@@ -479,7 +479,7 @@
                         <div class="kop-title">{{ $perusahaan->nama_perusahaan ?? 'PT PINASTIKA BHAKTI SEMESTA' }}</div>
                         <div class="kop-sub">Buku Rekening Kas &amp; Bank &bull; Pengelolaan Keuangan &amp; Akuntansi</div>
                         <div class="kop-desc">{{ $perusahaan->alamat ?? 'Jl. Suromulang Barat VI/20, Mojokerto' }}, {{ $perusahaan->kota ?? 'Mojokerto' }}, {{ $perusahaan->provinsi ?? 'Jawa Timur' }}</div>
-                        <div class="kop-meta">NPWP: {{ $perusahaan->npwp ?? '43.688.232.8-602.000' }} &bull; Telp: {{ $perusahaan->telepon ?? '+62 821 4164 3495' }} &bull; Email: {{ $perusahaan->email ?? 'kurniawan@pinastika.co.id' }}</div>
+                        <div class="kop-meta">NPWP: {{ $perusahaan->npwp ?? '0436882328602000' }} &bull; Telp: {{ $perusahaan->telepon ?? '+62 821 4164 3495' }} &bull; Email: {{ $perusahaan->email ?? 'kurniawan@pinastika.co.id' }}</div>
                     </div>
                 </div>
                 <div style="text-align:right">

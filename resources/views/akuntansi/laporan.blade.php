@@ -58,7 +58,7 @@
             <div>
                 <h1 class="text-xl font-black text-slate-950 uppercase">{{ $perusahaan->nama_perusahaan ?? 'PT PINASTIKA BHAKTI SEMESTA' }}</h1>
                 <p class="text-[11px] font-bold text-amber-700 uppercase">Pengolahan Limbah Industri, Bahan Bakar Alternatif RDF &amp; Pengelolaan Lingkungan</p>
-                <p class="text-[10px] text-slate-600 mt-0.5">{{ $perusahaan->alamat ?? 'Jl. Suromulang Barat VI/20, Mojokerto' }} | NPWP: {{ $perusahaan->npwp ?? '43.688.232.8-602.000' }} | Telp: {{ $perusahaan->telepon ?? '+62 821 4164 3495' }}</p>
+                <p class="text-[10px] text-slate-600 mt-0.5">{{ $perusahaan->alamat ?? 'Jl. Suromulang Barat VI/20, Mojokerto' }} | NPWP: {{ $perusahaan->npwp ?? '0436882328602000' }} | Telp: {{ $perusahaan->telepon ?? '+62 821 4164 3495' }}</p>
             </div>
         </div>
         <div class="text-right">

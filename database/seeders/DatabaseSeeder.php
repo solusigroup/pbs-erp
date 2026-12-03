@@ -56,16 +56,18 @@ class DatabaseSeeder extends Seeder
             [
                 'nama_perusahaan' => 'PT Pinastika Bhakti Semesta',
                 'singkatan' => 'PBS',
-                'npwp' => '43.688.232.8-602.000',
+                'npwp' => '0436882328602000',
+                'nomor_sppkp' => 'DN26179550606496167356113',
+                'tanggal_sppkp' => '2026-11-24',
                 'alamat' => 'Jl. Suromulang Barat VI/20, Mojokerto',
                 'kota' => 'Mojokerto',
                 'provinsi' => 'Jawa Timur',
                 'telepon' => '+62 821 4164 3495',
                 'email' => 'kurniawan@petalmail.com',
                 'website' => 'https://simpleakunting.id',
-                'bank_nama' => 'Bank Mandiri',
-                'bank_rekening' => '142-00-1234567-8',
-                'bank_atas_nama' => 'PT Pinastika Bhakti Semesta',
+                'bank_nama' => 'BCA',
+                'bank_rekening' => '0502535411',
+                'bank_atas_nama' => 'PINASTIKA BHAKTI SEME PT',
                 'bod_finance_tax' => 'Kurniawan, S.E., Ak., CA., M.Ak., CMA., CIBA., CIAP.',
             ]
         );

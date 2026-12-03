@@ -12,6 +12,8 @@ class Perusahaan extends Model
         'nama_perusahaan',
         'singkatan',
         'npwp',
+        'nomor_sppkp',
+        'tanggal_sppkp',
         'alamat',
         'kota',
         'provinsi',
@@ -22,6 +24,10 @@ class Perusahaan extends Model
         'bank_rekening',
         'bank_atas_nama',
         'bod_finance_tax',
+    ];
+
+    protected $casts = [
+        'tanggal_sppkp' => 'date',
     ];
 
     public function directors()

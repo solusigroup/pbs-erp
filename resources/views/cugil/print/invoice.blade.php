@@ -55,7 +55,7 @@
                 <div>
                     <h1 class="text-xl font-black tracking-tight text-slate-950 uppercase">{{ $perusahaan->nama_perusahaan ?? 'PT PINASTIKA BHAKTI SEMESTA' }}</h1>
                     <p class="text-xs text-slate-600 mt-0.5">{{ $perusahaan->alamat ?? 'Jl. Suromulang Barat VI/20, Mojokerto, Jawa Timur' }}</p>
-                    <p class="text-[11px] text-slate-500">NPWP: {{ $perusahaan->npwp ?? '43.688.232.8-602.000' }} | Telp: {{ $perusahaan->telepon ?? '+62 821 4164 3495' }} | Email: {{ $perusahaan->email ?? 'kurniawan@pinastika.co.id' }}</p>
+                    <p class="text-[11px] text-slate-500">NPWP: {{ $perusahaan->npwp ?? '0436882328602000' }} | Telp: {{ $perusahaan->telepon ?? '+62 821 4164 3495' }} | Email: {{ $perusahaan->email ?? 'kurniawan@pinastika.co.id' }}</p>
                 </div>
             </div>
             <div class="text-right">
@@ -195,9 +195,9 @@
                     <h4 class="font-bold text-slate-900 uppercase text-[11px] mb-1">Instruksi Pembayaran Transfer Bank:</h4>
                     <p class="text-[11px] text-slate-600 mb-2">Harap mencantumkan nomor invoice pada berita transfer bank:</p>
                     <div class="p-2.5 bg-white border border-slate-300 rounded-lg text-xs space-y-1 font-mono">
-                        <div><strong>Bank:</strong> Bank Mandiri KCP Mojokerto</div>
-                        <div><strong>No. Rekening:</strong> <span class="text-slate-950 font-bold">142-00-1234567-8</span></div>
-                        <div><strong>Atas Nama:</strong> PT Pinastika Bhakti Semesta</div>
+                        <div><strong>Bank:</strong> {{ $perusahaan->bank_nama ?? 'BCA' }}</div>
+                        <div><strong>No. Rekening:</strong> <span class="text-slate-950 font-bold">{{ $perusahaan->bank_rekening ?? '0502535411' }}</span></div>
+                        <div><strong>Atas Nama:</strong> {{ $perusahaan->bank_atas_nama ?? 'PINASTIKA BHAKTI SEME PT' }}</div>
                     </div>
                 </div>
                 <div class="mt-3 text-[10px] text-slate-500 italic">

@@ -55,7 +55,7 @@
                 <div>
                     <h1 class="text-xl font-black tracking-tight text-slate-950 uppercase">{{ $perusahaan->nama_perusahaan ?? 'PT PINASTIKA BHAKTI SEMESTA' }}</h1>
                     <p class="text-xs text-slate-600 mt-0.5">{{ $perusahaan->alamat ?? 'Jl. Suromulang Barat VI/20, Mojokerto, Jawa Timur' }}</p>
-                    <p class="text-[11px] text-slate-500">NPWP: {{ $perusahaan->npwp ?? '43.688.232.8-602.000' }} | Telp: {{ $perusahaan->telepon ?? '+62 821 4164 3495' }} | Email: {{ $perusahaan->email ?? 'kurniawan@pinastika.co.id' }}</p>
+                    <p class="text-[11px] text-slate-500">NPWP: {{ $perusahaan->npwp ?? '0436882328602000' }} | Telp: {{ $perusahaan->telepon ?? '+62 821 4164 3495' }} | Email: {{ $perusahaan->email ?? 'kurniawan@pinastika.co.id' }}</p>
                 </div>
             </div>
             <div class="text-right">
@@ -193,7 +193,7 @@
             </div>
             <div class="text-[11px] text-slate-500 mt-2 pt-2 border-t border-slate-200 grid grid-cols-2 gap-2">
                 <div>• Spesifikasi: Sesuai parameter kalori dan kadar air maksimum yang disepakati.</div>
-                <div>• Pembayaran: Transfer Rekening PT PBS (Bank Mandiri 142-00-1234567-8).</div>
+                <div>• Pembayaran: Transfer Rekening Resmi PT PBS ({{ $perusahaan->bank_nama ?? 'BCA' }} No. Rek {{ $perusahaan->bank_rekening ?? '0502535411' }} a.n. {{ $perusahaan->bank_atas_nama ?? 'PINASTIKA BHAKTI SEME PT' }}).</div>
             </div>
         </div>
 

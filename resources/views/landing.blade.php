@@ -150,7 +150,7 @@
                     <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75"></span>
                     <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#1B4D3E]"></span>
                 </span>
-                <span>NIB: 1911210009629 &bull; NPWP: 43.688.232.8-602.000 &bull; PMDN &bull; OSS-RBA BKPM RI</span>
+                <span>NIB: 1911210009629 &bull; NPWP: 0436882328602000 &bull; PMDN &bull; OSS-RBA BKPM RI</span>
             </div>
 
             <!-- Headline Utama -->
@@ -255,8 +255,8 @@
 
                     <div class="space-y-1 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 pr-4">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Nomor Pokok Wajib Pajak (NPWP):</span>
-                        <div class="text-sm font-black font-mono text-emerald-700 tracking-wider">43.688.232.8-602.000</div>
-                        <span class="text-[11px] text-slate-500 block">KPP Pratama Mojokerto &bull; WAPU BUMN 030</span>
+                        <div class="text-sm font-black font-mono text-emerald-700 tracking-wider">0436882328602000</div>
+                        <span class="text-[11px] text-slate-500 block">KPP Pratama Mojokerto &bull; SPPKP: DN26179550606496167356113</span>
                     </div>
 
                     <div class="space-y-1">
@@ -763,7 +763,7 @@
                                     <h5 class="text-xs font-bold text-[#0B0F19] uppercase">Akuntansi &amp; Pajak (DJP)</h5>
                                 </div>
                                 <p class="text-[11px] text-slate-600 leading-relaxed">
-                                    Penerbitan Invoice komersial, Faktur Pajak WAPU BUMN (030), &amp; pembukuan SAK di Bank Mandiri.
+                                    Penerbitan Invoice komersial, Faktur Pajak WAPU BUMN (030), &amp; pembukuan SAK di Bank BCA.
                                 </p>
                             </div>
                         </div>

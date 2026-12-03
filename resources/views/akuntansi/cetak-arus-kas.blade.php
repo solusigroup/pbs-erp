@@ -126,7 +126,7 @@
                             {{ $perusahaan->alamat ?? 'Jl. Suromulang Barat VI/20, Mergelo, Sooko' }}, {{ $perusahaan->kota ?? 'Mojokerto' }}, {{ $perusahaan->provinsi ?? 'Jawa Timur' }}
                         </p>
                         <p class="text-[10.5px] text-slate-500 mt-0.5">
-                            <span class="font-semibold text-slate-700">NPWP:</span> {{ $perusahaan->npwp ?? '43.688.232.8-602.000' }} &bull;
+                            <span class="font-semibold text-slate-700">NPWP:</span> {{ $perusahaan->npwp ?? '0436882328602000' }} &bull;
                             <span class="font-semibold text-slate-700">Telp:</span> {{ $perusahaan->telepon ?? '+62 821 4164 3495' }} &bull;
                             <span class="font-semibold text-slate-700">Email:</span> {{ $perusahaan->email ?? 'kurniawan@pinastika.co.id' }}
                         </p>

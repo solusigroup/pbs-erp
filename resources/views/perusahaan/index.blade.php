@@ -93,12 +93,23 @@
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-semibold text-slate-300 mb-1">Nomor Pokok Wajib Pajak (NPWP)</label>
-                        <input type="text" name="npwp" value="{{ old('npwp', $perusahaan->npwp ?? '01.234.567.8-602.000') }}" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-amber-300 font-mono text-xs focus:ring-2 focus:ring-amber-500">
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">NIK / NPWP (16 Digit)</label>
+                        <input type="text" name="npwp" value="{{ old('npwp', $perusahaan->npwp ?? '0436882328602000') }}" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-amber-300 font-mono text-xs focus:ring-2 focus:ring-amber-500">
                     </div>
                     <div>
                         <label class="block text-xs font-semibold text-slate-300 mb-1">Kuasa Direksi (Finance & Tax) <span class="text-rose-400">*</span></label>
                         <input type="text" name="bod_finance_tax" value="{{ old('bod_finance_tax', $perusahaan->bod_finance_tax ?? 'Kurniawan, S.E., Ak., CA., M.Ak., CMA., CIBA., CIAP.') }}" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white font-bold text-xs focus:ring-2 focus:ring-amber-500">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Nomor SPPKP (Pengukuhan PKP)</label>
+                        <input type="text" name="nomor_sppkp" value="{{ old('nomor_sppkp', $perusahaan->nomor_sppkp ?? 'DN26179550606496167356113') }}" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-emerald-300 font-mono text-xs focus:ring-2 focus:ring-amber-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Tanggal Berlaku SPPKP</label>
+                        <input type="date" name="tanggal_sppkp" value="{{ old('tanggal_sppkp', $perusahaan && $perusahaan->tanggal_sppkp ? \Carbon\Carbon::parse($perusahaan->tanggal_sppkp)->format('Y-m-d') : '2026-11-24') }}" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white font-mono text-xs focus:ring-2 focus:ring-amber-500">
                     </div>
                 </div>
 
@@ -142,15 +153,15 @@
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                         <div>
                             <label class="block text-[11px] text-slate-400 mb-1">Nama Bank</label>
-                            <input type="text" name="bank_nama" value="{{ old('bank_nama', $perusahaan->bank_nama ?? 'Bank Mandiri') }}" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs">
+                            <input type="text" name="bank_nama" value="{{ old('bank_nama', $perusahaan->bank_nama ?? 'BCA') }}" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs">
                         </div>
                         <div>
                             <label class="block text-[11px] text-slate-400 mb-1">Nomor Rekening</label>
-                            <input type="text" name="bank_rekening" value="{{ old('bank_rekening', $perusahaan->bank_rekening ?? '142-00-1234567-8') }}" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-amber-300 font-mono text-xs font-bold">
+                            <input type="text" name="bank_rekening" value="{{ old('bank_rekening', $perusahaan->bank_rekening ?? '0502535411') }}" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-amber-300 font-mono text-xs font-bold">
                         </div>
                         <div>
                             <label class="block text-[11px] text-slate-400 mb-1">Atas Nama Rekening</label>
-                            <input type="text" name="bank_atas_nama" value="{{ old('bank_atas_nama', $perusahaan->bank_atas_nama ?? 'PT Pinastika Bhakti Semesta') }}" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs">
+                            <input type="text" name="bank_atas_nama" value="{{ old('bank_atas_nama', $perusahaan->bank_atas_nama ?? 'PINASTIKA BHAKTI SEME PT') }}" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs">
                         </div>
                     </div>
                 </div>
@@ -189,16 +200,24 @@
 
                 <div class="space-y-2.5 text-xs text-slate-300">
                     <div class="flex items-center justify-between">
-                        <span class="text-slate-400">NPWP Legal:</span>
-                        <span class="text-amber-300 font-mono font-bold">{{ $perusahaan->npwp ?? '-' }}</span>
+                        <span class="text-slate-400">NIK / NPWP Legal:</span>
+                        <span class="text-amber-300 font-mono font-bold">{{ $perusahaan->npwp ?? '0436882328602000' }}</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="text-slate-400 shrink-0">Nomor SPPKP:</span>
+                        <span class="text-emerald-300 font-mono font-bold truncate">{{ $perusahaan->nomor_sppkp ?? 'DN26179550606496167356113' }}</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-slate-400">Berlaku Sejak:</span>
+                        <span class="text-slate-200 font-mono">{{ $perusahaan && $perusahaan->tanggal_sppkp ? \Carbon\Carbon::parse($perusahaan->tanggal_sppkp)->format('d-F-Y') : '24-November-2026' }}</span>
                     </div>
                     <div class="flex items-center justify-between">
                         <span class="text-slate-400">Rekening Resmi:</span>
-                        <span class="text-white font-mono">{{ $perusahaan->bank_nama ?? 'Bank Mandiri' }} - {{ $perusahaan->bank_rekening ?? '-' }}</span>
+                        <span class="text-white font-mono">{{ $perusahaan->bank_nama ?? 'BCA' }} - {{ $perusahaan->bank_rekening ?? '0502535411' }}</span>
                     </div>
                     <div class="flex items-center justify-between">
                         <span class="text-slate-400">A.N Rekening:</span>
-                        <span class="text-slate-200 font-medium">{{ $perusahaan->bank_atas_nama ?? '-' }}</span>
+                        <span class="text-slate-200 font-medium">{{ $perusahaan->bank_atas_nama ?? 'PINASTIKA BHAKTI SEME PT' }}</span>
                     </div>
                     <div class="flex items-center justify-between">
                         <span class="text-slate-400">Email Korespondensi:</span>

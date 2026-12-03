@@ -637,7 +637,7 @@
                     <div>
                         <div class="kop-title">{{ $perusahaan->nama_perusahaan ?? 'PT PINASTIKA BHAKTI SEMESTA' }}</div>
                         <div class="kop-sub">Executive Business Intelligence &bull; Laporan Evaluasi Komparatif YoY</div>
-                        <div class="kop-desc">{{ $perusahaan->alamat ?? 'Jl. Suromulang Barat VI/20, Mojokerto' }} | NPWP: {{ $perusahaan->npwp ?? '43.688.232.8-602.000' }}</div>
+                        <div class="kop-desc">{{ $perusahaan->alamat ?? 'Jl. Suromulang Barat VI/20, Mojokerto' }} | NPWP: {{ $perusahaan->npwp ?? '0436882328602000' }}</div>
                     </div>
                 </div>
                 <div>
