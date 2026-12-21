@@ -121,10 +121,15 @@
             </div>
 
             <div class="grid grid-cols-12 border-b border-slate-200 pb-2.5">
-                <div class="col-span-4 font-bold text-slate-600 uppercase text-[11px]">Untuk Pembayaran</div>
+                <div class="col-span-4 font-bold text-slate-600 uppercase text-[11px]">
+                    Untuk Pembayaran
+                    <span class="block text-[9px] font-normal normal-case text-teal-600 no-print mt-0.5"><i class="fas fa-pen text-[8px]"></i> Klik teks untuk mengedit</span>
+                </div>
                 <div class="col-span-8 text-slate-800">
-                    : {{ $isLunas ? 'Pelunasan' : 'Pembayaran' }} transaksi penjualan hasil olahan / barang sesuai dokumen <strong class="font-mono">{{ $sale->id_penjualan }}</strong>
-                    tanggal {{ $sale->tanggal ? \Carbon\Carbon::parse($sale->tanggal)->translatedFormat('d F Y') : date('d F Y') }}.
+                    <div contenteditable="true" class="outline-none rounded px-1.5 py-0.5 -mx-1.5 hover:bg-amber-50/70 focus:bg-amber-50 focus:ring-1 focus:ring-teal-500 border border-transparent hover:border-dashed hover:border-slate-300 print:border-0 print:bg-transparent print:p-0 print:m-0 transition">
+                        : {{ $isLunas ? 'Pelunasan' : 'Pembayaran' }} transaksi penjualan hasil olahan / barang sesuai dokumen <strong class="font-mono">{{ $sale->id_penjualan }}</strong>
+                        tanggal {{ $sale->tanggal ? \Carbon\Carbon::parse($sale->tanggal)->translatedFormat('d F Y') : date('d F Y') }}.
+                    </div>
                     @if($sale->items && $sale->items->count() > 0)
                         <div class="mt-2 border border-slate-200 rounded-lg overflow-hidden">
                             <table class="w-full text-[11px]">
