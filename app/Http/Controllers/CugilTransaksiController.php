@@ -1052,6 +1052,13 @@ class CugilTransaksiController extends Controller
         return view('cugil.print.faktur-pajak', compact('sale', 'perusahaan'));
     }
 
+    public function printKuitansi($id)
+    {
+        $sale = CugilSale::with(['customer', 'items'])->findOrFail($id);
+        $perusahaan = Perusahaan::first();
+        return view('cugil.print.kuitansi', compact('sale', 'perusahaan'));
+    }
+
     public function showPurchaseOrder($id)
     {
         $po = CugilPurchaseOrder::with(['supplier', 'items.barang', 'rawMaterials'])->findOrFail($id);

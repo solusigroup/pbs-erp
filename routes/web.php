@@ -102,6 +102,7 @@ Route::middleware(['auth'])->group(function () {
             Route::get('/{id}/surat-jalan', [CugilTransaksiController::class, 'printSuratJalan'])->name('surat-jalan');
             Route::get('/{id}/invoice',     [CugilTransaksiController::class, 'printInvoice'])->name('invoice');
             Route::get('/{id}/faktur-pajak',[CugilTransaksiController::class, 'printFakturPajak'])->name('faktur-pajak');
+            Route::get('/{id}/kuitansi',    [CugilTransaksiController::class, 'printKuitansi'])->name('kuitansi');
             Route::delete('/{id}',          [CugilTransaksiController::class, 'destroySale'])->name('destroy');
         });
 

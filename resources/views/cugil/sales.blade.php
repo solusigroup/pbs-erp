@@ -220,7 +220,8 @@
                                 <a href="{{ route('cugil.sales.so', $s->id) }}" target="_blank" class="px-1.5 py-0.5 bg-amber-600/20 hover:bg-amber-600 text-amber-300 hover:text-white text-[10px] font-bold border-r border-slate-700/80 transition" title="Cetak Sales Order (SO)">SO</a>
                                 <a href="{{ route('cugil.sales.surat-jalan', $s->id) }}" target="_blank" class="px-1.5 py-0.5 bg-blue-600/20 hover:bg-blue-600 text-blue-300 hover:text-white text-[10px] font-bold border-r border-slate-700/80 transition" title="Cetak Surat Jalan / DO">DO</a>
                                 <a href="{{ route('cugil.sales.invoice', $s->id) }}" target="_blank" class="px-1.5 py-0.5 bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white text-[10px] font-bold border-r border-slate-700/80 transition" title="Cetak Commercial Invoice">Inv</a>
-                                <a href="{{ route('cugil.sales.faktur-pajak', $s->id) }}" target="_blank" class="px-1.5 py-0.5 bg-purple-600/20 hover:bg-purple-600 text-purple-300 hover:text-white text-[10px] font-bold transition" title="Cetak Faktur Pajak (PPN)">Pajak</a>
+                                <a href="{{ route('cugil.sales.faktur-pajak', $s->id) }}" target="_blank" class="px-1.5 py-0.5 bg-purple-600/20 hover:bg-purple-600 text-purple-300 hover:text-white text-[10px] font-bold border-r border-slate-700/80 transition" title="Cetak Faktur Pajak (PPN)">Pajak</a>
+                                <a href="{{ route('cugil.sales.kuitansi', $s->id) }}" target="_blank" class="px-1.5 py-0.5 bg-teal-600/20 hover:bg-teal-600 text-teal-300 hover:text-white text-[10px] font-bold transition" title="Cetak Kuitansi / Tanda Pelunasan">Kuitansi</a>
                             </div>
 
                             @if(auth()->user()->canMutate())
