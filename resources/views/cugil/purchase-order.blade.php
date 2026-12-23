@@ -198,8 +198,8 @@
 </div>
 
 {{-- Modal Buat PO Baru (Multi-SKU) --}}
-<div id="modalTambahPO" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-8">
+<div id="modalTambahPO" class="hidden fixed inset-0 bg-black/70 z-50 flex items-start justify-center p-4 overflow-y-auto">
+    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-auto">
         <div class="flex items-center justify-between pb-3 border-b border-gray-700 mb-4">
             <h3 class="text-lg font-bold text-white flex items-center gap-2">
                 <i class="fas fa-file-invoice text-blue-400"></i> Buat Purchase Order (PO) Baru &mdash; Multi-SKU Item
@@ -329,8 +329,8 @@
 </div>
 
 {{-- Modal Edit PO --}}
-<div id="modalEditPO" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-8">
+<div id="modalEditPO" class="hidden fixed inset-0 bg-black/70 z-50 flex items-start justify-center p-4 overflow-y-auto">
+    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-auto">
         <div class="flex items-center justify-between pb-3 border-b border-gray-700 mb-4">
             <h3 class="text-lg font-bold text-white flex items-center gap-2">
                 <i class="fas fa-edit text-indigo-400"></i> Edit Purchase Order (PO) &mdash; <span id="edit_po_nomor_display" class="text-amber-400 font-mono"></span>

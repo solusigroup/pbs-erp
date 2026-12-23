@@ -222,8 +222,8 @@
                 </tr>
 
                 {{-- Modal Update Payment --}}
-                <div id="modalBayarRaw{{ $raw->id }}" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
-                    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-md border border-gray-700 shadow-2xl">
+                <div id="modalBayarRaw{{ $raw->id }}" class="hidden fixed inset-0 bg-black/70 z-50 flex items-start justify-center p-4 overflow-y-auto">
+                    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-md border border-gray-700 shadow-2xl my-auto">
                         <h3 class="text-lg font-bold text-white mb-2">Update Pembayaran Bahan Masuk</h3>
                         <p class="text-xs text-gray-400 mb-4">{{ $raw->nama_pemasok }} &bull; Total Tagihan: <strong class="text-white">Rp {{ number_format($raw->tagihan, 0, ',', '.') }}</strong></p>
                         
@@ -268,8 +268,8 @@
 </div>
 
 {{-- Modal Input Penerimaan Bahan Masuk (Tarik dari PO / Multi-SKU) --}}
-<div id="modalTambahRaw" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-8">
+<div id="modalTambahRaw" class="hidden fixed inset-0 bg-black/70 z-50 flex items-start justify-center p-4 overflow-y-auto">
+    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-auto">
         <div class="flex items-center justify-between pb-3 border-b border-gray-700 mb-4">
             <h3 class="text-lg font-bold text-white flex items-center gap-2">
                 <i class="fas fa-boxes-stacked text-amber-400"></i> Input Penerimaan Bahan Masuk (CUGIL RAW)
@@ -419,8 +419,8 @@
 </div>
 
 {{-- Modal Edit Penerimaan Bahan Baku (RAW) --}}
-<div id="modalEditRaw" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-8">
+<div id="modalEditRaw" class="hidden fixed inset-0 bg-black/70 z-50 flex items-start justify-center p-4 overflow-y-auto">
+    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-auto">
         <div class="flex items-center justify-between pb-3 border-b border-gray-700 mb-4">
             <h3 class="text-lg font-bold text-white flex items-center gap-2">
                 <i class="fas fa-edit text-amber-400"></i> Edit Penerimaan Bahan Baku (RAW) &mdash; <span id="edit_raw_ref_display" class="text-amber-400 font-mono"></span>
