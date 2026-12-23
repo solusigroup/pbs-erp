@@ -247,8 +247,8 @@
                 </tr>
 
                 {{-- Modal Update Sale Payment & Attachment --}}
-                <div id="modalBayarSale{{ $s->id }}" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
-                    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-lg border border-gray-700 shadow-2xl">
+                <div id="modalBayarSale{{ $s->id }}" class="hidden fixed inset-0 bg-black/70 z-50 flex items-start justify-center p-4 overflow-y-auto">
+                    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-lg border border-gray-700 shadow-2xl my-auto">
                         <div class="flex items-center justify-between pb-3 border-b border-gray-700 mb-4">
                             <h3 class="text-lg font-bold text-white flex items-center gap-2">
                                 <i class="fas fa-edit text-emerald-400"></i> Update Pelunasan &amp; Slip Timbangan
@@ -323,8 +323,8 @@
 </div>
 
 {{-- Modal Input Penjualan Baru (Multi-SKU) --}}
-<div id="modalTambahSale" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-8">
+<div id="modalTambahSale" class="hidden fixed inset-0 bg-black/70 z-50 flex items-start justify-center p-4 overflow-y-auto">
+    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-auto">
         <div class="flex items-center justify-between pb-3 border-b border-gray-700 mb-4">
             <h3 class="text-lg font-bold text-white flex items-center gap-2">
                 <i class="fas fa-hand-holding-dollar text-emerald-400"></i> Input Faktur Penjualan CUGIL (Multi-SKU Item)
@@ -490,8 +490,8 @@
 </div>
 
 {{-- Modal Edit Penjualan (Multi-SKU) --}}
-<div id="modalEditSale" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-8">
+<div id="modalEditSale" class="hidden fixed inset-0 bg-black/70 z-50 flex items-start justify-center p-4 overflow-y-auto">
+    <div class="bg-gray-800 rounded-xl p-6 w-full max-w-4xl border border-gray-700 shadow-2xl my-auto">
         <div class="flex items-center justify-between pb-3 border-b border-gray-700 mb-4">
             <h3 class="text-lg font-bold text-white flex items-center gap-2">
                 <i class="fas fa-edit text-amber-400"></i> Edit Transaksi Penjualan CUGIL
@@ -683,8 +683,8 @@
 </div>
 
 {{-- Modal Quick Upload Foto Timbangan --}}
-<div id="modalUploadFotoTimbanganSingle" class="hidden fixed inset-0 bg-black/75 z-50 flex items-center justify-center p-4">
-    <div class="bg-gray-800 rounded-2xl p-6 w-full max-w-md border border-gray-700 shadow-2xl">
+<div id="modalUploadFotoTimbanganSingle" class="hidden fixed inset-0 bg-black/75 z-50 flex items-start justify-center p-4 overflow-y-auto">
+    <div class="bg-gray-800 rounded-2xl p-6 w-full max-w-md border border-gray-700 shadow-2xl my-auto">
         <div class="flex items-center justify-between pb-3 border-b border-gray-700 mb-4">
             <h3 class="text-base font-bold text-white flex items-center gap-2">
                 <i class="fas fa-camera text-cyan-400"></i> Upload Foto Slip Timbangan
